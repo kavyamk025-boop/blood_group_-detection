@@ -1,0 +1,9 @@
+node_modules/
+.env
+.venv
+_pycache_/
+*.keras
+*.h5
+*.pt
+*.onnx
+blood_group_model.keras
